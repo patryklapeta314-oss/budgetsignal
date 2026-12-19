@@ -1,0 +1,449 @@
+[
+  {
+    "firma": "Demo A",
+    "numer_umowy": "TEST-26-A",
+    "kwota_projektu": 360000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "sprawdzona": true,
+    "zakupy": [
+      {
+        "nazwa": "serwery i sprzęt sieciowy",
+        "tagi": [
+          "serwery",
+          "chmura",
+          "komputery",
+          "IT"
+        ],
+        "nazwa_en": "servers and network equipment",
+        "tagi_en": [
+          "servers",
+          "cloud",
+          "computers",
+          "IT"
+        ],
+        "cytat": "Zakup dwóch serwerów i przełącznika do nowego biura.",
+        "cytat_en": "We will purchase two servers and a network switch for the new office.",
+        "stan": "brak_ogloszenia",
+        "ogloszenie": null,
+        "pewnosc": "wysoka"
+      }
+    ]
+  },
+  {
+    "firma": "Demo B",
+    "numer_umowy": "TEST-26-B",
+    "kwota_projektu": 500000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "zakupy": [
+      {
+        "nazwa": "serwery z kartami GPU",
+        "tagi": [
+          "serwery",
+          "karty GPU",
+          "sprzęt komputerowy",
+          "centrum danych",
+          "zakup"
+        ],
+        "nazwa_en": "servers with GPU cards",
+        "tagi_en": [
+          "servers",
+          "GPU cards",
+          "computer hardware",
+          "data center",
+          "purchase"
+        ],
+        "cytat": "Zamówimy trzy serwery z kartami GPU do symulacji.",
+        "cytat_en": "We plan to order three GPU servers for simulations.",
+        "stan": "brak_ogloszenia",
+        "ogloszenie": null,
+        "pewnosc": "wysoka"
+      }
+    ]
+  },
+  {
+    "firma": "Demo C",
+    "numer_umowy": "TEST-26-C",
+    "kwota_projektu": 640000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "zakupy": [
+      {
+        "nazwa": "serwer NAS z macierzą RAID",
+        "tagi": [
+          "serwer NAS",
+          "macierz RAID",
+          "serwer",
+          "przechowywanie danych",
+          "backup"
+        ],
+        "nazwa_en": "NAS server with RAID array",
+        "tagi_en": [
+          "NAS server",
+          "RAID array",
+          "server",
+          "data storage",
+          "backup"
+        ],
+        "cytat": "Zespół potrzebuje serwera NAS z macierzą RAID do kopii zapasowych.",
+        "cytat_en": "The team needs a NAS server with a RAID array for backups.",
+        "stan": "brak_ogloszenia",
+        "ogloszenie": null,
+        "pewnosc": "wysoka"
+      }
+    ]
+  },
+  {
+    "firma": "Demo D",
+    "numer_umowy": "TEST-26-D",
+    "kwota_projektu": 780000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "zakupy": [
+      {
+        "nazwa": "projektowanie strony internetowej UX/UI",
+        "tagi": [
+          "projektowanie strony",
+          "UX",
+          "UI",
+          "strona internetowa",
+          "usługi projektowe"
+        ],
+        "nazwa_en": "website design UX/UI",
+        "tagi_en": [
+          "website design",
+          "UX",
+          "UI",
+          "website",
+          "design services"
+        ],
+        "cytat": "Projekt obejmuje opracowanie UX i UI nowej witryny sklepu.",
+        "cytat_en": "The project includes UX and UI design for the new store website.",
+        "stan": "brak_ogloszenia",
+        "ogloszenie": null,
+        "pewnosc": "wysoka"
+      }
+    ]
+  },
+  {
+    "firma": "Demo E",
+    "numer_umowy": "TEST-26-E",
+    "kwota_projektu": 920000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "zakupy": [
+      {
+        "nazwa": "przygotowanie i uruchomienie strony internetowej",
+        "tagi": [
+          "strona internetowa",
+          "web development",
+          "projektowanie stron",
+          "usługi IT",
+          "tłumaczenia"
+        ],
+        "nazwa_en": "preparation and launch of a website",
+        "tagi_en": [
+          "website",
+          "web development",
+          "site design",
+          "IT services",
+          "translations"
+        ],
+        "cytat": "Zlecimy wykonanie i uruchomienie dwujęzycznej strony dla klientów.",
+        "cytat_en": "We will commission a bilingual customer website and its launch.",
+        "stan": "brak_ogloszenia",
+        "ogloszenie": null,
+        "pewnosc": "wysoka"
+      }
+    ]
+  },
+  {
+    "firma": "Demo F",
+    "numer_umowy": "TEST-26-F",
+    "kwota_projektu": 1060000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "zakupy": [
+      {
+        "nazwa": "strona internetowa projektu",
+        "tagi": [
+          "strona internetowa",
+          "projekt",
+          "promocja",
+          "usługi internetowe",
+          "tworzenie stron"
+        ],
+        "nazwa_en": "project website",
+        "tagi_en": [
+          "website",
+          "project",
+          "promotion",
+          "internet services",
+          "website creation"
+        ],
+        "cytat": "Powstanie strona projektu z harmonogramem warsztatów.",
+        "cytat_en": "The project website will list the workshop schedule.",
+        "stan": "brak_ogloszenia",
+        "ogloszenie": null,
+        "pewnosc": "wysoka"
+      }
+    ]
+  },
+  {
+    "firma": "Demo G",
+    "numer_umowy": "TEST-26-G",
+    "kwota_projektu": 1200000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "sprawdzona": true,
+    "zakupy": [
+      {
+        "nazwa": "12 elektrycznych wózków paletowych",
+        "tagi": [
+          "wózek widłowy",
+          "wózek paletowy",
+          "magazyn"
+        ],
+        "nazwa_en": "12 electric pallet trucks",
+        "tagi_en": [
+          "forklift",
+          "pallet truck",
+          "warehouse"
+        ],
+        "cytat": "Planujemy zakup 2 elektrycznych wózków paletowych do pakowni i 10 do magazynu.",
+        "cytat_en": "We plan to buy 2 electric pallet trucks for packing and 10 for the warehouse.",
+        "stan": "brak_ogloszenia",
+        "ogloszenie": null,
+        "pewnosc": "wysoka"
+      },
+      {
+        "nazwa": "fotowoltaika",
+        "tagi": [
+          "panele",
+          "energia"
+        ],
+        "nazwa_en": "solar panels",
+        "tagi_en": [
+          "photovoltaics",
+          "solar",
+          "energy"
+        ],
+        "cytat": "Zamówimy montaż instalacji fotowoltaicznej na dachu hali.",
+        "cytat_en": "We will commission a rooftop solar installation at the warehouse.",
+        "stan": "przepadl",
+        "ogloszenie": {
+          "pierwsza_publikacja": "2026-08-08",
+          "termin_ofert": "2026-09-03"
+        },
+        "pewnosc": "wysoka"
+      },
+      {
+        "nazwa": "platforma do zamówień online",
+        "tagi": [
+          "sklep internetowy",
+          "strona",
+          "aplikacja",
+          "platforma B2B"
+        ],
+        "nazwa_en": "online ordering platform",
+        "tagi_en": [
+          "online store",
+          "website",
+          "app",
+          "B2B platform"
+        ],
+        "cytat": "Dostawcy będą przyjmować zamówienia przez nową platformę online.",
+        "cytat_en": "Suppliers will take orders through a new online platform.",
+        "stan": "brak_ogloszenia",
+        "ogloszenie": null,
+        "pewnosc": "wysoka"
+      }
+    ]
+  },
+  {
+    "firma": "Demo H",
+    "numer_umowy": "TEST-26-H",
+    "kwota_projektu": 1340000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "zakupy": [
+      {
+        "nazwa": "elektryczny wózek widłowy",
+        "tagi": [
+          "wózek widłowy elektryczny",
+          "wózek widłowy",
+          "sprzęt magazynowy",
+          "pojazd transportowy"
+        ],
+        "nazwa_en": "electric forklift",
+        "tagi_en": [
+          "electric forklift",
+          "forklift",
+          "warehouse equipment",
+          "transport vehicle"
+        ],
+        "cytat": "Zakup elektrycznego wózka widłowego do rozładunku skrzyń.",
+        "cytat_en": "We will purchase an electric forklift to unload crates.",
+        "stan": "ucieka",
+        "ogloszenie": {
+          "pierwsza_publikacja": "2026-12-10",
+          "termin_ofert": "2026-12-28"
+        },
+        "pewnosc": "wysoka"
+      }
+    ]
+  },
+  {
+    "firma": "Demo I",
+    "numer_umowy": "TEST-26-I",
+    "kwota_projektu": 1480000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "sprawdzona": true,
+    "zakupy": [
+      {
+        "nazwa": "elektryczny wózek widłowy",
+        "tagi": [
+          "wózek widłowy",
+          "magazyn"
+        ],
+        "nazwa_en": "electric forklift",
+        "tagi_en": [
+          "forklift",
+          "warehouse",
+          "sideloader"
+        ],
+        "cytat": "Zakup jednego elektrycznego wózka widłowego do obsługi hali.",
+        "cytat_en": "We will buy one electric forklift for the assembly hall.",
+        "stan": "przepadl",
+        "ogloszenie": {
+          "pierwsza_publikacja": "2026-10-10",
+          "termin_ofert": "2026-10-22"
+        },
+        "pewnosc": "wysoka"
+      }
+    ]
+  },
+  {
+    "firma": "Demo J",
+    "numer_umowy": "TEST-26-J",
+    "kwota_projektu": 1620000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "zakupy": [
+      {
+        "nazwa": "instalacja fotowoltaiczna 50 kWp z magazynem energii",
+        "tagi": [
+          "instalacja fotowoltaiczna",
+          "magazyn energii",
+          "energia odnawialna",
+          "moduł PV",
+          "off-grid"
+        ],
+        "nazwa_en": "50 kWp photovoltaic installation with energy storage",
+        "tagi_en": [
+          "photovoltaic installation",
+          "energy storage",
+          "renewable energy",
+          "PV module",
+          "off-grid"
+        ],
+        "cytat": "Zakup instalacji fotowoltaicznej 50 kWp z magazynem energii dla chłodni.",
+        "cytat_en": "We will purchase a 50 kWp solar installation with battery storage for cold storage.",
+        "stan": "brak_ogloszenia",
+        "ogloszenie": null,
+        "pewnosc": "wysoka"
+      }
+    ]
+  },
+  {
+    "firma": "Demo K",
+    "numer_umowy": "TEST-26-K",
+    "kwota_projektu": 1760000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "zakupy": [
+      {
+        "nazwa": "elektryczny wózek widłowy",
+        "tagi": [
+          "wózek widłowy",
+          "elektryczny wózek",
+          "transport wewnętrzny",
+          "sprzęt magazynowy",
+          "logistyka"
+        ],
+        "nazwa_en": "electric forklift truck",
+        "tagi_en": [
+          "forklift truck",
+          "electric forklift",
+          "internal transport",
+          "warehouse equipment",
+          "logistics"
+        ],
+        "cytat": "Zakup elektrycznego wózka widłowego do przewozu części.",
+        "cytat_en": "We will buy an electric forklift for moving components.",
+        "stan": "brak_ogloszenia",
+        "ogloszenie": null,
+        "pewnosc": "wysoka"
+      },
+      {
+        "nazwa": "instalacja fotowoltaiczna",
+        "tagi": [
+          "instalacja fotowoltaiczna",
+          "energia odnawialna",
+          "montaż",
+          "energia elektryczna",
+          "panel słoneczny"
+        ],
+        "nazwa_en": "photovoltaic installation",
+        "tagi_en": [
+          "photovoltaic installation",
+          "renewable energy",
+          "installation",
+          "electricity",
+          "solar panel"
+        ],
+        "cytat": "Na dachu zakładu zaplanowano instalację fotowoltaiczną.",
+        "cytat_en": "The factory roof is earmarked for solar panels.",
+        "stan": "brak_ogloszenia",
+        "ogloszenie": null,
+        "pewnosc": "wysoka"
+      }
+    ]
+  },
+  {
+    "firma": "Demo L",
+    "numer_umowy": "TEST-26-L",
+    "kwota_projektu": 1900000,
+    "start": "2026-10-01",
+    "koniec": "2028-07-01",
+    "sprawdzona": true,
+    "zakupy": [
+      {
+        "nazwa": "system AI do tłumaczeń z agentami AI",
+        "tagi": [
+          "sztuczna inteligencja",
+          "agenci AI",
+          "oprogramowanie",
+          "model językowy"
+        ],
+        "nazwa_en": "AI translation system with AI agents",
+        "tagi_en": [
+          "artificial intelligence",
+          "AI agents",
+          "software",
+          "language model"
+        ],
+        "cytat": "Zlecimy dostawę systemu tłumaczeń z agentami AI do obsługi katalogu.",
+        "cytat_en": "We will procure a translation system with AI agents for our catalogue.",
+        "stan": "ucieka",
+        "ogloszenie": {
+          "pierwsza_publikacja": "2026-12-11",
+          "termin_ofert": "2026-12-30"
+        },
+        "pewnosc": "wysoka"
+      }
+    ]
+  }
+]
